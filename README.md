@@ -1,7 +1,5 @@
 <div align="center">
 
-<a href="https://frizalrisk.vercel.app/"><img src="assets/apartment-tour.webp" width="100%" alt="A walk through my portfolio: a neon-lit 3D apartment above a rainy city" /></a>
-
 # Mohammad Afrizal Rizky Setyawan
 
 <a href="https://frizalrisk.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22B8CF&center=true&vCenter=true&width=640&height=40&lines=Full-Stack+Developer+Intern+%40+DBKlik;Flutter+%26+Laravel+Developer;HRIS+%26+Project+Management+Products" alt="Full-Stack Developer Intern at DBKlik. Flutter and Laravel developer." /></a>
