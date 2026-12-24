@@ -75,12 +75,6 @@ I contribute to four connected products for human resources and project coordina
 <p>IoT prototype that monitors and controls a mini dryer from a phone, with an ESP32, a DHT11 sensor and relays.</p>
 <p><code>ESP32</code> <code>Flutter</code> <code>Firebase</code></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://frizalrisk.vercel.app/"><img src="assets/apartment.jpg" width="100%" alt="After Hours, Apartment 047" /></a>
-<h3><a href="https://github.com/Frizr/MyPortfolio">After Hours · Apartment 047</a></h3>
-<p>My portfolio as a 3D apartment you can walk through, in English and Indonesian.</p>
-<p><code>Three.js</code> <code>JavaScript</code> <code>Vite</code></p>
-</td>
 </tr>
 </table>
 
