@@ -1,71 +1,31 @@
 <div align="center">
 
-<img src="assets/black-hole.gif" width="100%" alt="A black hole made of ASCII characters, bending the light of the disk that turns around it" />
-
-<pre>
-███████╗██████╗ ██╗███████╗██████╗ 
-██╔════╝██╔══██╗██║╚══███╔╝██╔══██╗
-█████╗  ██████╔╝██║  ███╔╝ ██████╔╝
-██╔══╝  ██╔══██╗██║ ███╔╝  ██╔══██╗
-██║     ██║  ██║██║███████╗██║  ██║
-╚═╝     ╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝
-</pre>
+<img src="assets/singularity.gif" width="100%" alt="FRIZR in ASCII letters. A black hole pulls the letters in, spits them back out, and a small ship flies past" />
 
 <a href="https://frizalrisk.vercel.app/"><img src="https://img.shields.io/badge/Do%20not%20open%20this%20door-B4232F?style=for-the-badge" alt="Do not open this door (portfolio)" /></a> <a href="https://www.linkedin.com/in/afrizal-rizky-setyawan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:afrizalrizky000@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-## `> whoami`
+## 01 · The crew
 
 I'm an **Information Technology undergraduate** and a **full-stack developer intern**. I work mainly with **Flutter/Dart** and **PHP/Laravel**, from the interface to the API, the database and the tests behind it.
 
-<img src="assets/donut.gif" width="100%" alt="A terminal: an ASCII donut spins while a short profile types itself out" />
+<img src="assets/crew.gif" width="100%" alt="A terminal on a donut-shaped space station types out a short crew profile" />
 
-## `> experience`
+## 02 · The work station
 
-**Full-Stack Developer Intern** · 2026 – present
+As a **full-stack developer intern** since 2026, I help build four connected products for human resources and project work.
 
-I help build four connected products for human resources and project work.
-
-```text
-               |
-            ___|___
-           |  dev  |
- .---------'-------'-----------------------------------------.
- | [#][ ][#]  HR, mobile        attendance, leave, overtime, |
- | [ ][#][#]                    claims, notifications        |
- |-----------------------------------------------------------|
- | [#][#][ ]  HR, web           administration, data, forms  |
- |-----------------------------------------------------------|
- | [ ][#][ ]  Projects, web     planning, team coordination  |
- |-----------------------------------------------------------|
- | [#][ ][#]  Projects, mobile  still under construction     |
- '-----------------------------------------------------------'
-```
+<img src="assets/station.gif" width="100%" alt="A space station with four modules. HR mobile app: attendance, leave, overtime, claims, notifications. HR web app: administration, data, forms, daily operations. Projects web app: planning and team coordination. Projects mobile app: under construction, with the ship helping to weld it" />
 
 - Build and maintain features with Flutter/Dart, PHP/Laravel, JavaScript and MySQL.
 - Connect REST APIs and Firebase to existing applications.
 - Handle validation, authorization and database-driven workflows.
 - Debug integrations, write tests and document the technical parts.
 
-## `> ls /dev/random`
+## 03 · Planets I've built
 
-Nothing useful here. I just like things that move.
-
-<table>
-<tr>
-<td width="33%"><img src="assets/fire.gif" width="100%" alt="ASCII fire" /></td>
-<td width="33%"><img src="assets/knot.gif" width="100%" alt="A turning ASCII trefoil knot" /></td>
-<td width="33%"><img src="assets/warp.gif" width="100%" alt="A flight through an ASCII tunnel" /></td>
-</tr>
-<tr>
-<td align="center"><sub>production, Friday 17:00</sub></td>
-<td align="center"><sub>my git history</sub></td>
-<td align="center"><sub>one more bug before bed</sub></td>
-</tr>
-</table>
-
-## `> ls projects/`
+<img src="assets/planets.gif" width="100%" alt="The ship flies past six turning planets, one for each project: SMADHANI LMS, Kasir Kilat, MyTabungan, Boss Laundry, DRY and DOWN" />
 
 <table>
 <tr>
@@ -114,31 +74,24 @@ Nothing useful here. I just like things that move.
 
 **Also in progress:** [MyGiziApp](https://github.com/Frizr/MyGiziApp), nutrition analysis from food photos with Flutter, Go and Gemini.
 
-## `> cat stack.txt`
+## 04 · Ship systems
 
-<img src="assets/platform.gif" width="100%" alt="A split-flap departure board. Web: PHP, Laravel, JavaScript, Tailwind. Mobile: Flutter, Dart, Riverpod, BLoC. Data: MySQL, Firebase, REST API. Games: Godot, C#. Hardware: ESP32, C++. Thesis: Python, computer vision, delayed." />
+<img src="assets/systems.gif" width="100%" alt="A split-flap status board. Web: PHP, Laravel, JavaScript, Tailwind, online. Mobile: Flutter, Dart, Riverpod, BLoC, online. Data: MySQL, Firebase, REST API, online. Games: Godot, C#, charging. Hardware: ESP32, C++, charging. Thesis: Python, computer vision, scanning." />
 
-## `> tail -f thesis.log`
+## 05 · Rover log
 
-I'm studying how computer vision can spot road damage in photos.
+Even planets have potholes. My thesis looks at how computer vision can spot road damage in photos.
 
-<img src="assets/road.gif" width="100%" alt="An illustration of an ASCII road at night, with boxes drawn around potholes and cracks as they pass" />
+<img src="assets/rover.gif" width="100%" alt="An illustration of a rover's view: a road on another planet, with boxes drawn around potholes and cracks as they pass" />
 
-## `> exit`
+## 06 · The airlock
 
 <div align="center">
 
-<a href="https://frizalrisk.vercel.app/"><img src="assets/door.gif" width="100%" alt="A closed door in the dark. It opens a little, light spills out, a cat watches, and it shuts again" /></a>
+<a href="https://frizalrisk.vercel.app/"><img src="assets/airlock.gif" width="100%" alt="An astronaut cat floats next to a door in the middle of space. The door opens a little, light spills out, and it shuts again" /></a>
 
-<pre>
-      |\      _,,,---,,_       
-ZZZzz /,`.-'`'    -.  ;-;;,_   
-     |,4-  ) )-,_. ,\ (  `'-'  
-    '---''(_/--'  `-'\_)       
-</pre>
+**[The cat won't tell you what's behind the door.](https://frizalrisk.vercel.app/)**
 
 Open to remote freelance, part-time and junior development work.
-
-**[I won't tell you what's behind the door.](https://frizalrisk.vercel.app/)**
 
 </div>
