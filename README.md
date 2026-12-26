@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://frizalrisk.vercel.app/"><img src="assets/hero.gif" width="100%" alt="A neon apartment floating in the dark, drawn in ASCII characters until a scan line turns it into 3D" /></a>
+<img src="assets/hero.gif" width="100%" alt="A black hole made of ASCII characters, bending the light of the disk that turns around it" />
 
 <pre>
 ███████╗██████╗ ██╗███████╗██████╗ 
@@ -11,7 +11,7 @@
 ╚═╝     ╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝
 </pre>
 
-<a href="https://frizalrisk.vercel.app/"><img src="https://img.shields.io/badge/Walk%20into%20the%20apartment-FF2F8E?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Open the 3D portfolio" /></a>
+<a href="https://frizalrisk.vercel.app/"><img src="https://img.shields.io/badge/Do%20not%20open%20this%20door-B4232F?style=for-the-badge" alt="Do not open this door (portfolio)" /></a> <a href="https://www.linkedin.com/in/afrizal-rizky-setyawan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:afrizalrizky000@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -19,7 +19,7 @@
 
 I'm an **Information Technology undergraduate** and a **full-stack developer intern**. I work mainly with **Flutter/Dart** and **PHP/Laravel**, from the interface to the API, the database and the tests behind it.
 
-<img src="assets/terminal.gif" width="100%" alt="A terminal: two ASCII friends on the moon watch a planet turn while a short profile types itself out" />
+<img src="assets/terminal.gif" width="100%" alt="A terminal: an ASCII donut spins while a short profile types itself out" />
 
 ## `> experience`
 
@@ -30,7 +30,7 @@ I help build four connected products for human resources and project work.
 ```text
                |
             ___|___
-           |  047  |
+           |  dev  |
  .---------'-------'-----------------------------------------.
  | [#][ ][#]  HR, mobile        attendance, leave, overtime, |
  | [ ][#][#]                    claims, notifications        |
@@ -48,20 +48,20 @@ I help build four connected products for human resources and project work.
 - Handle validation, authorization and database-driven workflows.
 - Debug integrations, write tests and document the technical parts.
 
-## `> cd apartment-047`
+## `> ls /dev/random`
 
-My portfolio is a 3D apartment you can walk around in, built with Three.js. These loops were recorded inside it.
+Nothing useful here. I just like things that move.
 
 <table>
 <tr>
-<td width="33%"><img src="assets/holo.gif" width="100%" alt="A pocket projector showing a turning voxel city" /></td>
-<td width="33%"><img src="assets/poster.gif" width="100%" alt="Two living posters made of ASCII characters" /></td>
-<td width="33%"><img src="assets/rain.gif" width="100%" alt="Rain on the window above a red neon city" /></td>
+<td width="33%"><img src="assets/fire.gif" width="100%" alt="ASCII fire" /></td>
+<td width="33%"><img src="assets/knot.gif" width="100%" alt="A turning ASCII trefoil knot" /></td>
+<td width="33%"><img src="assets/warp.gif" width="100%" alt="A flight through an ASCII tunnel" /></td>
 </tr>
 <tr>
-<td align="center"><sub>voxel city on the coffee table</sub></td>
-<td align="center"><sub>posters made of characters</sub></td>
-<td align="center"><sub>the view from the window</sub></td>
+<td align="center"><sub>production, Friday 17:00</sub></td>
+<td align="center"><sub>my git history</sub></td>
+<td align="center"><sub>one more bug before bed</sub></td>
 </tr>
 </table>
 
@@ -128,7 +128,7 @@ I'm studying how computer vision can spot road damage in photos.
 
 <div align="center">
 
-<img src="assets/lounge.gif" width="100%" alt="The apartment lounge with a neon sign that reads NO SLEEP, scanned from ASCII into 3D" />
+<a href="https://frizalrisk.vercel.app/"><img src="assets/door.gif" width="100%" alt="A closed door in the dark. It opens a little, light spills out, a cat watches, and it shuts again" /></a>
 
 <pre>
       |\      _,,,---,,_       
@@ -139,6 +139,6 @@ ZZZzz /,`.-'`'    -.  ;-;;,_
 
 Open to remote freelance, part-time and junior development work.
 
-**[The door is open.](https://frizalrisk.vercel.app/)**
+**[I won't tell you what's behind the door.](https://frizalrisk.vercel.app/)**
 
 </div>
