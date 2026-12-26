@@ -2,28 +2,30 @@
 
 <img src="assets/singularity.gif" width="100%" alt="FRIZR in ASCII letters. A black hole pulls the letters in, spits them back out, and a small ship flies past" />
 
-<a href="https://frizalrisk.vercel.app/"><img src="https://img.shields.io/badge/Do%20not%20open%20this%20door-B4232F?style=for-the-badge" alt="Do not open this door (portfolio)" /></a> <a href="https://www.linkedin.com/in/afrizal-rizky-setyawan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:afrizalrizky000@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://frizalrisk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-B4232F?style=for-the-badge" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/afrizal-rizky-setyawan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:afrizalrizky000@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-## 01 · The crew
+## About
 
 I'm an **Information Technology undergraduate** and a **full-stack developer intern**. I work mainly with **Flutter/Dart** and **PHP/Laravel**, from the interface to the API, the database and the tests behind it.
 
-<img src="assets/crew.gif" width="100%" alt="A terminal on a donut-shaped space station types out a short crew profile" />
+<img src="assets/profile.gif" width="100%" alt="A terminal types out a short profile next to a turning ASCII ring" />
 
-## 02 · The work station
+## Experience
 
-As a **full-stack developer intern** since 2026, I help build four connected products for human resources and project work.
+**Full-Stack Developer Intern** · 2026 – present
 
-<img src="assets/station.gif" width="100%" alt="A space station with four modules. HR mobile app: attendance, leave, overtime, claims, notifications. HR web app: administration, data, forms, daily operations. Projects web app: planning and team coordination. Projects mobile app: under construction, with the ship helping to weld it" />
+I help build four connected products for human resources and project work.
+
+<img src="assets/experience.gif" width="100%" alt="A space station with four modules. HR mobile app: attendance, leave, overtime, claims, notifications. HR web app: administration, data, forms, daily operations. Projects web app: planning and team coordination. Projects mobile app: under construction, with the ship helping to weld it" />
 
 - Build and maintain features with Flutter/Dart, PHP/Laravel, JavaScript and MySQL.
 - Connect REST APIs and Firebase to existing applications.
 - Handle validation, authorization and database-driven workflows.
 - Debug integrations, write tests and document the technical parts.
 
-## 03 · Planets I've built
+## Projects
 
 <img src="assets/planets.gif" width="100%" alt="The ship flies past six turning planets, one for each project: SMADHANI LMS, Kasir Kilat, MyTabungan, Boss Laundry, DRY and DOWN" />
 
@@ -74,24 +76,24 @@ As a **full-stack developer intern** since 2026, I help build four connected pro
 
 **Also in progress:** [MyGiziApp](https://github.com/Frizr/MyGiziApp), nutrition analysis from food photos with Flutter, Go and Gemini.
 
-## 04 · Ship systems
+## Tech stack
 
-<img src="assets/systems.gif" width="100%" alt="A split-flap status board. Web: PHP, Laravel, JavaScript, Tailwind, online. Mobile: Flutter, Dart, Riverpod, BLoC, online. Data: MySQL, Firebase, REST API, online. Games: Godot, C#, charging. Hardware: ESP32, C++, charging. Thesis: Python, computer vision, scanning." />
+<img src="assets/tech-stack.gif" width="100%" alt="A split-flap status board. Web: PHP, Laravel, JavaScript, Tailwind, main. Mobile: Flutter, Dart, Riverpod, BLoC, main. Data: MySQL, Firebase, REST API, main. Games: Godot, C#, projects. Hardware: ESP32, C++, projects. Thesis: Python, computer vision, research." />
 
-## 05 · Rover log
+## Research
 
-Even planets have potholes. My thesis looks at how computer vision can spot road damage in photos.
+My thesis looks at how computer vision can spot road damage in photos.
 
-<img src="assets/rover.gif" width="100%" alt="An illustration of a rover's view: a road on another planet, with boxes drawn around potholes and cracks as they pass" />
+<img src="assets/research.gif" width="100%" alt="An illustration of a rover's view: a road on another planet, with boxes drawn around potholes and cracks as they pass" />
 
-## 06 · The airlock
+## Contact
 
 <div align="center">
 
 <a href="https://frizalrisk.vercel.app/"><img src="assets/airlock.gif" width="100%" alt="An astronaut cat floats next to a door in the middle of space. The door opens a little, light spills out, and it shuts again" /></a>
 
-**[The cat won't tell you what's behind the door.](https://frizalrisk.vercel.app/)**
+I'm open to remote freelance, part-time and junior software development work.
 
-Open to remote freelance, part-time and junior development work.
+**[Portfolio](https://frizalrisk.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/afrizal-rizky-setyawan/)** · **[Email](mailto:afrizalrizky000@gmail.com)**
 
 </div>
