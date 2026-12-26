@@ -1,54 +1,82 @@
 <div align="center">
 
-# Mohammad Afrizal Rizky Setyawan
+<a href="https://frizalrisk.vercel.app/"><img src="assets/hero.gif" width="100%" alt="A neon apartment floating in the dark, drawn in ASCII characters until a scan line turns it into 3D" /></a>
 
-<a href="https://frizalrisk.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22B8CF&center=true&vCenter=true&width=640&height=40&lines=Full-Stack+Developer+Intern+%40+DBKlik;Flutter+%26+Laravel+Developer;HRIS+%26+Project+Management+Products" alt="Full-Stack Developer Intern at DBKlik. Flutter and Laravel developer." /></a>
+<pre>
+███████╗██████╗ ██╗███████╗██████╗ 
+██╔════╝██╔══██╗██║╚══███╔╝██╔══██╗
+█████╗  ██████╔╝██║  ███╔╝ ██████╔╝
+██╔══╝  ██╔══██╗██║ ███╔╝  ██╔══██╗
+██║     ██║  ██║██║███████╗██║  ██║
+╚═╝     ╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝
+</pre>
 
-<a href="https://frizalrisk.vercel.app/"><img src="https://img.shields.io/badge/Walk%20into%20my%20portfolio-FF2F8E?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/afrizal-rizky-setyawan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:afrizalrizky000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/Frizr/MyPortfolio/blob/main/after-hours/cv/Afrizal-Rizky-Setyawan-en-ats.pdf"><img src="https://img.shields.io/badge/CV-English-1F2937?style=for-the-badge" alt="CV in English" /></a> <a href="https://github.com/Frizr/MyPortfolio/blob/main/after-hours/cv/Afrizal-Rizky-Setyawan-id-ats.pdf"><img src="https://img.shields.io/badge/CV-Indonesia-1F2937?style=for-the-badge" alt="CV in Indonesian" /></a>
+<a href="https://frizalrisk.vercel.app/"><img src="https://img.shields.io/badge/Walk%20into%20the%20apartment-FF2F8E?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Open the 3D portfolio" /></a>
 
 </div>
 
-## About me
+## `> whoami`
 
-I'm an **Information Technology undergraduate at Telkom University Surabaya** (GPA 3.62/4.00) and a **Full-Stack Developer Intern at DBKlik Surabaya**. I work mainly with **Flutter/Dart** and **PHP/Laravel**, from the interface to the API, the database and the tests behind it.
+I'm an **Information Technology undergraduate** and a **full-stack developer intern**. I work mainly with **Flutter/Dart** and **PHP/Laravel**, from the interface to the API, the database and the tests behind it.
 
-I'm open to remote freelance, part-time and junior software development work.
+<img src="assets/terminal.gif" width="100%" alt="A terminal: two ASCII friends on the moon watch a planet turn while a short profile types itself out" />
 
-<img src="assets/terminal.gif" width="100%" alt="A terminal with ASCII art of two friends on the moon watching a planet turn, next to a short profile: role, company, products, education, languages, frameworks, tools and thesis" />
+## `> experience`
 
-## Experience
+**Full-Stack Developer Intern** · 2026 – present
 
-### Full-Stack Developer Intern · DBKlik Surabaya
-*July 2026 – Present*
+I help build four connected products for human resources and project work.
 
-I contribute to four connected products for human resources and project coordination.
-
-| Product | Platform | What it covers |
-| --- | --- | --- |
-| **DBKlik HRIS App** | Mobile | Attendance, leave, overtime, claims and notifications |
-| **DBKlik HRIS Web** | Web | HR administration, data management, forms and daily operations |
-| **SPARK Web** | Web | Project management and team coordination |
-| **SPARK App** | Mobile | The mobile side of SPARK, still in development |
+```text
+               |
+            ___|___
+           |  047  |
+ .---------'-------'-----------------------------------------.
+ | [#][ ][#]  HR, mobile        attendance, leave, overtime, |
+ | [ ][#][#]                    claims, notifications        |
+ |-----------------------------------------------------------|
+ | [#][#][ ]  HR, web           administration, data, forms  |
+ |-----------------------------------------------------------|
+ | [ ][#][ ]  Projects, web     planning, team coordination  |
+ |-----------------------------------------------------------|
+ | [#][ ][#]  Projects, mobile  still under construction     |
+ '-----------------------------------------------------------'
+```
 
 - Build and maintain features with Flutter/Dart, PHP/Laravel, JavaScript and MySQL.
 - Connect REST APIs and Firebase to existing applications.
-- Handle data validation, authorization and database-driven workflows.
-- Debug integrations, write tests and contribute technical documentation.
+- Handle validation, authorization and database-driven workflows.
+- Debug integrations, write tests and document the technical parts.
 
-<sub>Company repositories are private, so this covers the products only at a high level.</sub>
+## `> cd apartment-047`
 
-## Featured projects
+My portfolio is a 3D apartment you can walk around in, built with Three.js. These loops were recorded inside it.
+
+<table>
+<tr>
+<td width="33%"><img src="assets/holo.gif" width="100%" alt="A pocket projector showing a turning voxel city" /></td>
+<td width="33%"><img src="assets/poster.gif" width="100%" alt="Two living posters made of ASCII characters" /></td>
+<td width="33%"><img src="assets/rain.gif" width="100%" alt="Rain on the window above a red neon city" /></td>
+</tr>
+<tr>
+<td align="center"><sub>voxel city on the coffee table</sub></td>
+<td align="center"><sub>posters made of characters</sub></td>
+<td align="center"><sub>the view from the window</sub></td>
+</tr>
+</table>
+
+## `> ls projects/`
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Frizr/smadhani-lms"><img src="assets/smadhani-lms.jpg" width="100%" alt="SMADHANI LMS student dashboard" /></a>
+<a href="https://github.com/Frizr/smadhani-lms"><img src="assets/smadhani-lms.gif" width="100%" alt="SMADHANI LMS dashboard appearing out of ASCII" /></a>
 <h3><a href="https://github.com/Frizr/smadhani-lms">SMADHANI LMS</a></h3>
-<p>Learning platform for SMA Dharma Wanita Surabaya, with class journals, schedules and academic periods. Team project; I own the repository and merge the team's work.</p>
+<p>School learning platform with class journals, schedules and academic periods. Team project; I own the repository and merge the team's work.</p>
 <p><code>PHP</code> <code>Moodle</code> <code>MySQL</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Frizr/KasirKilat"><img src="assets/kasir-kilat.jpg" width="100%" alt="Kasir Kilat sales report" /></a>
+<a href="https://github.com/Frizr/KasirKilat"><img src="assets/kasir-kilat.gif" width="100%" alt="Kasir Kilat sales report appearing out of ASCII" /></a>
 <h3><a href="https://github.com/Frizr/KasirKilat">Kasir Kilat</a></h3>
 <p>Point-of-sale app for small shops. Team project; I built sign-in with roles and the checkout that updates stock with every sale.</p>
 <p><code>Flutter</code> <code>GetX</code> <code>Firestore</code></p>
@@ -56,13 +84,13 @@ I contribute to four connected products for human resources and project coordina
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Frizr/MyTabungan"><img src="assets/mytabungan.jpg" width="100%" alt="MyTabungan home screen" /></a>
+<a href="https://github.com/Frizr/MyTabungan"><img src="assets/mytabungan.gif" width="100%" alt="MyTabungan home screen appearing out of ASCII" /></a>
 <h3><a href="https://github.com/Frizr/MyTabungan">MyTabungan</a></h3>
 <p>Savings planner with goals, deposits, withdrawals, simulations, progress reports and biometric sign-in.</p>
 <p><code>Flutter</code> <code>Riverpod</code> <code>Firebase</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Frizr/Boss_Laundry"><img src="assets/boss-laundry.jpg" width="100%" alt="Boss Laundry dashboard with sample data" /></a>
+<a href="https://github.com/Frizr/Boss_Laundry"><img src="assets/boss-laundry.gif" width="100%" alt="Boss Laundry dashboard with sample data appearing out of ASCII" /></a>
 <h3><a href="https://github.com/Frizr/Boss_Laundry">Boss Laundry</a></h3>
 <p>Web-based point of sale for a laundry: orders, payments, services, reports and user access.</p>
 <p><code>PHP</code> <code>MySQL</code> <code>JavaScript</code></p>
@@ -70,40 +98,47 @@ I contribute to four connected products for human resources and project coordina
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Frizr/DRY"><img src="assets/dry.jpg" width="100%" alt="ESP32, sensor and relay of the DRY prototype" /></a>
+<a href="https://github.com/Frizr/DRY"><img src="assets/dry.gif" width="100%" alt="ESP32, sensor and relay of the DRY prototype appearing out of ASCII" /></a>
 <h3><a href="https://github.com/Frizr/DRY">DRY</a></h3>
 <p>IoT prototype that monitors and controls a mini dryer from a phone, with an ESP32, a DHT11 sensor and relays.</p>
 <p><code>ESP32</code> <code>Flutter</code> <code>Firebase</code></p>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Frizr/DOWN"><img src="assets/down.gif" width="100%" alt="DOWN title art, a graveyard with green crystals, appearing out of ASCII" /></a>
+<h3><a href="https://github.com/Frizr/DOWN">DOWN</a></h3>
+<p>Top-down action game, still in progress.</p>
+<p><code>C#</code> <code>Godot 4</code></p>
+</td>
 </tr>
 </table>
 
-**Also in progress:** [MyGiziApp](https://github.com/Frizr/MyGiziApp), nutrition analysis from food photos with Flutter, Go and Gemini, and [DOWN](https://github.com/Frizr/DOWN), a top-down action game in C# and Godot 4.
+**Also in progress:** [MyGiziApp](https://github.com/Frizr/MyGiziApp), nutrition analysis from food photos with Flutter, Go and Gemini.
 
-## Tech stack
+## `> cat stack.txt`
 
-| Area | Technologies |
-| --- | --- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=dart,php,js,go,cs,java" height="40" alt="Dart, PHP, JavaScript, Go, C#, Java" /> |
-| **Frameworks and engines** | <img src="https://skillicons.dev/icons?i=flutter,laravel,tailwind,godot" height="40" alt="Flutter, Laravel, Tailwind CSS, Godot" /> |
-| **Data and cloud** | <img src="https://skillicons.dev/icons?i=mysql,firebase,aws" height="40" alt="MySQL, Firebase, AWS" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="40" alt="Git, GitHub, VS Code, Figma" /> |
+<img src="assets/stack.gif" width="100%" alt="A split-flap departure board. Web: PHP, Laravel, JavaScript, Tailwind. Mobile: Flutter, Dart, Riverpod, BLoC. Data: MySQL, Firebase, REST API. Games: Godot, C#. Hardware: ESP32, C++. Thesis: Python, computer vision, delayed." />
 
-**Exploring now:** maintainable Laravel applications, Flutter architecture, and computer vision for my thesis on road damage detection.
+## `> tail -f thesis.log`
 
-## GitHub activity
+I'm studying how computer vision can spot road damage in photos.
 
-<div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Frizr&theme=tokyonight" width="100%" alt="GitHub contribution history" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Frizr&theme=tokyonight" width="49%" alt="Repositories per language" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Frizr&theme=tokyonight" width="49%" alt="GitHub stats" />
-</div>
+<img src="assets/road.gif" width="100%" alt="An illustration of an ASCII road at night, with boxes drawn around potholes and cracks as they pass" />
 
----
+## `> exit`
 
 <div align="center">
 
-**Building practical software, one project at a time.**
+<img src="assets/lounge.gif" width="100%" alt="The apartment lounge with a neon sign that reads NO SLEEP, scanned from ASCII into 3D" />
 
-[Portfolio](https://frizalrisk.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/afrizal-rizky-setyawan/) · [afrizalrizky000@gmail.com](mailto:afrizalrizky000@gmail.com)
+<pre>
+      |\      _,,,---,,_       
+ZZZzz /,`.-'`'    -.  ;-;;,_   
+     |,4-  ) )-,_. ,\ (  `'-'  
+    '---''(_/--'  `-'\_)       
+</pre>
+
+Open to remote freelance, part-time and junior development work.
+
+**[The door is open.](https://frizalrisk.vercel.app/)**
 
 </div>
