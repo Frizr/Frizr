@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="A black hole made of ASCII characters, bending the light of the disk that turns around it" />
+<img src="assets/black-hole.gif" width="100%" alt="A black hole made of ASCII characters, bending the light of the disk that turns around it" />
 
 <pre>
 ███████╗██████╗ ██╗███████╗██████╗ 
@@ -19,7 +19,7 @@
 
 I'm an **Information Technology undergraduate** and a **full-stack developer intern**. I work mainly with **Flutter/Dart** and **PHP/Laravel**, from the interface to the API, the database and the tests behind it.
 
-<img src="assets/terminal.gif" width="100%" alt="A terminal: an ASCII donut spins while a short profile types itself out" />
+<img src="assets/donut.gif" width="100%" alt="A terminal: an ASCII donut spins while a short profile types itself out" />
 
 ## `> experience`
 
@@ -116,7 +116,7 @@ Nothing useful here. I just like things that move.
 
 ## `> cat stack.txt`
 
-<img src="assets/stack.gif" width="100%" alt="A split-flap departure board. Web: PHP, Laravel, JavaScript, Tailwind. Mobile: Flutter, Dart, Riverpod, BLoC. Data: MySQL, Firebase, REST API. Games: Godot, C#. Hardware: ESP32, C++. Thesis: Python, computer vision, delayed." />
+<img src="assets/platform.gif" width="100%" alt="A split-flap departure board. Web: PHP, Laravel, JavaScript, Tailwind. Mobile: Flutter, Dart, Riverpod, BLoC. Data: MySQL, Firebase, REST API. Games: Godot, C#. Hardware: ESP32, C++. Thesis: Python, computer vision, delayed." />
 
 ## `> tail -f thesis.log`
 
