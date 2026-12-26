@@ -16,9 +16,14 @@ I'm an **Information Technology undergraduate** and a **full-stack developer int
 
 **Full-Stack Developer Intern** · 2026 – present
 
-I help build four connected products for human resources and project work.
+I help build two connected products, each with a web and a mobile app:
 
-<img src="assets/experience.gif" width="100%" alt="A space station with four modules. HR mobile app: attendance, leave, overtime, claims, notifications. HR web app: administration, data, forms, daily operations. Projects web app: planning and team coordination. Projects mobile app: under construction, with the ship helping to weld it" />
+- **HRIS**, a human resource information system. Employees use it for attendance, leave, overtime and claims; HR uses it for administration and employee data.
+- **SPARK**, a project management app for planning work and coordinating teams. The mobile app is still in development.
+
+<img src="assets/hris-spark.gif" width="100%" alt="A space station with four modules. HRIS mobile app: attendance, leave, overtime, claims, notifications. HRIS web app: administration, data, forms, daily operations. SPARK web app: project management and team coordination. SPARK mobile app: in development, with the ship helping to weld it" />
+
+**What I do**
 
 - Build and maintain features with Flutter/Dart, PHP/Laravel, JavaScript and MySQL.
 - Connect REST APIs and Firebase to existing applications.
